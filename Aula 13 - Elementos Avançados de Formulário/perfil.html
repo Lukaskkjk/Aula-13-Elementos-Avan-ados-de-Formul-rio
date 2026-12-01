@@ -1,0 +1,123 @@
+<!--
+Descricao: Use a documentação do HTML, CSS e Javascript na w3schools para:
+Criar uma tela de login contendo entrada de usuário como email, senha com campos ocultos, link para cadastro (não precisa ir para página alguma), link para resgate de senha (não precisa de página), validação de formulário com javascript.
+nome_arquivo: perfil.html
+nome_exercicio: Aula 13 - Elementos Avançados de Formulário
+nome_aluno: Lucas Samoel Bento de Farias
+email_aluno: lucas.farias5@aluno.cps.sp.gov.br
+turma: WEBI-ISW028-A
+-->
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil - NovaWeb</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>Cadastro de Perfil</h1>
+
+        <p>Preencha as informações abaixo.</p>
+
+        <form id="formPerfil">
+
+            <label for="nome">Nome completo:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+            <label for="emailPerfil">E-mail:</label>
+            <input type="email" id="emailPerfil"
+            placeholder="Digite seu e-mail" required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone"
+            placeholder="Digite seu telefone" required>
+
+            <label for="setor">Setor:</label>
+
+            <select id="setor" required>
+
+                <option value="">Selecione um setor</option>
+                <option value="Atendimento">Atendimento</option>
+                <option value="Financeiro">Financeiro</option>
+                <option value="Tecnologia">Tecnologia</option>
+                <option value="Administrativo">Administrativo</option>
+
+            </select>
+
+            <fieldset>
+
+                <legend>Período de trabalho:</legend>
+
+                <label class="opcao">
+                    <input type="radio" name="periodo"
+                    value="Manhã" required>
+                    Manhã
+                </label>
+
+                <label class="opcao">
+                    <input type="radio" name="periodo"
+                    value="Tarde">
+                    Tarde
+                </label>
+
+                <label class="opcao">
+                    <input type="radio" name="periodo"
+                    value="Noite">
+                    Noite
+                </label>
+
+            </fieldset>
+
+            <fieldset>
+
+                <legend>Áreas de interesse:</legend>
+
+                <label class="opcao">
+                    <input type="checkbox" name="interesses"
+                    value="Programação">
+                    Programação
+                </label>
+
+                <label class="opcao">
+                    <input type="checkbox" name="interesses"
+                    value="Design">
+                    Design
+                </label>
+
+                <label class="opcao">
+                    <input type="checkbox" name="interesses"
+                    value="Tecnologia">
+                    Tecnologia
+                </label>
+
+            </fieldset>
+
+            <label for="descricao">Sobre você:</label>
+
+            <textarea id="descricao" rows="5"
+            placeholder="Escreva um pouco sobre você..."
+            required></textarea>
+
+            <label class="opcao">
+                <input type="checkbox" id="termos" required>
+                Confirmo que as informações estão corretas.
+            </label>
+
+            <button type="submit">Enviar cadastro</button>
+
+            <p id="mensagemPerfil"></p>
+
+            <a href="cadastro.html" class="voltar">
+                Voltar para o login
+            </a>
+        </form>
+         <script src="script.js" defer></script>
+    </main>
+</body>
+</html>

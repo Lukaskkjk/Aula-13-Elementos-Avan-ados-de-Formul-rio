@@ -1,0 +1,190 @@
+/*
+Descricao: Use a documentação do HTML, CSS e Javascript na w3schools para:
+Criar uma tela de login contendo entrada de usuário como email, senha com campos ocultos, link para cadastro (não precisa ir para página alguma), link para resgate de senha (não precisa de página), validação de formulário com javascript.
+nome_arquivo: style.css
+nome_exercicio: Aula 13 - Elementos Avançados de Formulário
+nome_aluno: Lucas Samoel Bento de Farias
+email_aluno: lucas.farias5@aluno.cps.sp.gov.br
+turma: WEBI-ISW028-A
+*/
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f1f1f1;
+    color: #333;
+}
+
+h1 {
+    color: #315b7d;
+    text-align: center;
+}
+
+p {
+    text-align: center;
+    color: #666;
+}
+
+/* Tela de login */
+
+.pagina-login {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caixa-login {
+    width: 100%;
+    max-width: 380px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.caixa-login form {
+    margin-top: 25px;
+}
+
+/* Formulários */
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #9bbbd3;
+}
+
+/* Botões */
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #315b7d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: #24445f;
+}
+
+/* Links do login */
+
+.links-login {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.links-login a, .voltar {
+    color: #315b7d;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.links-login a:hover, .voltar:hover {
+    text-decoration: underline;
+}
+
+.informacao {
+    margin-top: 15px;
+    padding: 8px;
+    background-color: #f1f1f1;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* Página de perfil */
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+fieldset {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+}
+
+legend {
+    color: #315b7d;
+    font-weight: bold;
+}
+
+.opcao {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 10px 0;
+    font-weight: normal;
+}
+
+.opcao input {
+    width: auto;
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* Mensagens */
+
+#mensagemLogin, #mensagemPerfil {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.voltar {
+    display: block;
+    margin-top: 20px;
+    text-align: center;
+}
+
+/* Ajuste para celular */
+
+@media (max-width: 500px) {
+
+    .container {
+        padding: 18px;
+    }
+
+    .links-login {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .caixa-login {
+        padding: 20px;
+    }
+
+}
